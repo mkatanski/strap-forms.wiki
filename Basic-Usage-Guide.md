@@ -185,4 +185,4 @@ and in `MyForm.js`, instead of `<button type="submit">Submit</button>`, write:
 ...
 ```
 
-Let's briefly analyze the button component. Unlike previous components, this does not use the HoC pattern. There is no need, because all we need is to listen for a specific event. To do this, we add a listener event through the `addListener` method passed in through context to each component that is a child of StrapForm. The `onFormUpdate` event is invoked every time any input changes its state.
+Let's briefly analyze the button component. Unlike previous components, this does not use the HoC pattern. There is no need, because all we need is to listen for a specific event. To do this, we add a listener using the `addListener` method. It is passed in through the context to each component that is a child of `StrapForm`. The `onFormUpdate` event is invoked every time any input changes its state.
