@@ -130,7 +130,7 @@ class MyForm extends React.Component {
 }
 ```
 
-Note that submit button, in this case, will not respond to changes in the form, eg: invalid state. For example, to implement disabling button when the form has errors, you can use `<MyForm />` **state** but it will lead to rerendering all components each time the change is made. Strap Forms offer better solution by using built-in events system. 
+Note that submit button, in this case, will not respond to changes in the form, eg: invalid state. For example, to implement disabling button when the form has errors, you can use `<MyForm />` **state** but it will lead to rerendering all components each time the change is made. Strap Forms offer better solution by using context events. 
 
 Let's look at how to write your own button:
 
