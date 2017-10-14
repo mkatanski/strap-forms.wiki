@@ -164,11 +164,9 @@ For example:
 function(WrappedComponent: ReactElement): <StrapInput>
 ```
 
-Creates a new `<StrapInput>` component which is responsible of
+As the name implies, `StrapInput` creates a component for entering data by the user. It is also responsible for the validation of this data. 
 
 ## `<StrapInput>`
-
-As the name implies, `StrapInput` creates a component for entering data by the user. It is also responsible for the validation of this data. 
 
 `StrapInput` should be a child of the `StrapForm` component.
 
